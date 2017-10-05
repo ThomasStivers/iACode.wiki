@@ -1,0 +1,4 @@
+# What Is Version Control?
+As we write software it is common to have many files of source code in various states of stability. There is the version ready to be used by end users, the one for beta testers, the one you are working on at the moment, and the one you worked on last Tuesday when you had that great idea that kind of worked, but you didn't get around to finishing.
+
+Version control systems, revision control systems, or any number of other names describe a system where you can check in your work when it is at a known state and then come back to that state with ease. You might think of it as a way to save your game. Git is one of the most widely used revision control systems in 2017. There have been many other systems, and many of them are still used by major open source projects, but git allows developers to collaborate easily without getting in each others' way.
