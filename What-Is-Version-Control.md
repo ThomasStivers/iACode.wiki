@@ -8,9 +8,13 @@ Github provides a suite of tools called [Github Desktop](https://desktop.github.
 
 ## Example
 This wiki is hosted on [Github](https://github.com) and can be updated by its owner. If you have git installed you can make a copy of the wiki for yourself using the `git clone` command as follows:
+
 	git clone https://github.com/ThomasStivers/iACode.wiki.git
+
 The above command makes a copy of this wiki in a directory on your computer. Now you can edit the markdown source code of the pages to your heart's content. If you make a change to one of the files you can save it back to the repository on Github as follows:
+
 	git add updated-file.md
 	git commit -m "Updated a file."
 	git push
+
 Now your changes have been recorded and the version of the file at Github is updated.
