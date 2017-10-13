@@ -7,7 +7,7 @@ Version control systems, revision control systems, or any number of other names 
 Github provides a suite of tools called [Github Desktop](https://desktop.github.com/) which include the git command line tool, but when getting started the Github Desktop client may seem overwhelming. Github Desktop is accessible, but the application window behaves more like a web page than a standard Windows application. You will have to switch between the virtual cursor/browse mode and forms mode/focus mode quite a bit in this app. For JAWS `Insert+Z` and for NVDA `Insert+Space are your friends. Happily for me you can get to a command line environment from within the Github Desktop with `Control+grave accent`. There are plenty of keyboard shortcuts in Github Desktop and it is easy to make commits with both summary and description log messages.
 
 ## Example
-This wiki is hosted on [Github](https://github.com) and can be updated by its owner. If you have git installed you can make a copy of the wiki for yourself using the `git clone` command as follows:
+This wiki is hosted on [Github](https://github.com) and can be updated by its owner. If you have git installed you can make a copy of the wiki for yourself using the [`git clone`](https://git-scm.com/docs/git-clone) command as follows:
 
 	git clone https://github.com/ThomasStivers/iACode.wiki.git
 
@@ -18,3 +18,9 @@ The above command makes a copy of this wiki in a directory on your computer. Now
 	git push
 
 Now your changes have been recorded and the version of the file at Github is updated.
+
+## Some Projects Using Git
+Thousands of open source projects use git to collaborate. Here are just a few examples.
+
+ - [NonVisual Desktop Access (NVDA)](https://github.com/nvaccess/nvda)
+ - [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus)
